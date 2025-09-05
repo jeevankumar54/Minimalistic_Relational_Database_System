@@ -1,1 +1,1 @@
-# Sw3
+# Minimalistic Relational Database System
